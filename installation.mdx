@@ -1,0 +1,43 @@
+---
+title: "Installation"
+description: "Install HeadsetStatus on your Linux system"
+---
+
+## Arch Linux (AUR)
+
+The easiest way to install on Arch Linux or Arch-based distributions:
+
+```bash
+yay -S headsetstatus
+```
+
+<Tip>Any AUR helper works: `paru`, `trizen`, etc.</Tip>
+
+## From source
+
+### Prerequisites
+
+Install the required dependencies before building:
+
+- CMake >= 3.16
+- Qt6 (Core, Widgets, DBus)
+- UPower
+- C++17 compiler (GCC or Clang)
+
+### Build and install
+
+```bash
+git clone https://github.com/mewset/headsetstatus.git
+cd headsetstatus
+cmake -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+sudo cmake --install build --prefix /usr
+```
+
+<Accordion title="Build with unit tests">
+```bash
+cmake -B build -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTS=ON
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+</Accordion>

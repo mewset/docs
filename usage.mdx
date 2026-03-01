@@ -1,0 +1,34 @@
+---
+title: "Usage"
+description: "Run and use HeadsetStatus"
+---
+
+## Starting HeadsetStatus
+
+```bash
+# GUI mode (system tray)
+HeadsetStatus
+
+# Headless mode (notifications only, no tray icon)
+HeadsetStatus --no-tray
+
+# Show version
+HeadsetStatus --version
+```
+
+## CLI options
+
+| Option | Description |
+|--------|-------------|
+| `-h, --help` | Show help message |
+| `-v, --version` | Show version number |
+| `-n, --no-tray` | Headless mode — run without system tray |
+| `-d, --debug` | Enable debug output |
+
+## Headless mode
+
+Headless mode (`--no-tray`) runs HeadsetStatus as a background process without a tray icon. It still sends desktop notifications for battery events. Useful for minimal desktop setups, servers, or scripts.
+
+```bash
+HeadsetStatus --no-tray &
+```

@@ -1,0 +1,42 @@
+---
+title: "Auto-start"
+description: "Start HeadsetStatus automatically on login"
+---
+
+## Systemd (recommended)
+
+Enable the included user service to start HeadsetStatus on login:
+
+```bash
+systemctl --user enable --now headsetstatus.service
+```
+
+To stop and disable:
+
+```bash
+systemctl --user disable --now headsetstatus.service
+```
+
+## Hyprland / Sway
+
+Add to your compositor config:
+
+<CodeGroup>
+```bash Hyprland
+# ~/.config/hypr/hyprland.conf
+exec-once = HeadsetStatus
+```
+
+```bash Sway
+# ~/.config/sway/config
+exec HeadsetStatus
+```
+</CodeGroup>
+
+## XDG Autostart
+
+For desktop environments that support XDG autostart (GNOME, KDE, XFCE):
+
+```bash
+cp /usr/share/applications/HeadsetStatus.desktop ~/.config/autostart/
+```

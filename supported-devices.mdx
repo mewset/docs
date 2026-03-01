@@ -1,0 +1,22 @@
+---
+title: "Supported devices"
+description: "Headset brands and models supported by HeadsetStatus"
+---
+
+HeadsetStatus auto-detects headsets from 20+ brands via UPower.
+
+## Supported brands
+
+Jabra, Bose, Sony, Sennheiser, JBL, Beats, HyperX, SteelSeries, Razer, Logitech, Corsair, Plantronics, Audio-Technica, Beyerdynamic, AKG, Skullcandy, Anker, AirPods, Galaxy Buds, Pixel Buds, Surface Headphones
+
+## How detection works
+
+HeadsetStatus queries UPower for connected devices and filters them by known headset vendor IDs and device type. Any device reported as `headset` or `headphones` by UPower is shown, even if the brand isn't listed above.
+
+## Missing your headset?
+
+If your headset isn't detected, [open an issue](https://github.com/mewset/headsetstatus/issues) with your device details. Include the output of:
+
+```bash
+HeadsetStatus --debug
+```

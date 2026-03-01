@@ -1,97 +1,42 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
+title: "HeadsetStatus"
+description: "Lightweight headset battery monitor for Linux"
 ---
 
-## Setting up
+HeadsetStatus is a fast, minimal system tray app that shows battery and connection status for wireless and USB headsets. Real-time updates via D-Bus and desktop notifications — all in a 39 KB binary.
 
-Get your documentation site up and running in minutes.
+## Features
 
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
-
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
-
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
+<CardGroup cols={2}>
+  <Card title="System tray" icon="headphones">
+    Native emoji icons with device count badge in your system tray.
   </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
+  <Card title="Notifications" icon="bell">
+    Alerts for low battery, charging complete, and device disconnect.
   </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+  <Card title="Headless mode" icon="terminal">
+    Run without a tray icon using `--no-tray` for servers and scripts.
   </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
+  <Card title="Multi-device" icon="layer-group">
+    Submenu with individual status for each connected device.
   </Card>
-</Columns>
+  <Card title="Real-time" icon="bolt">
+    Instant updates via D-Bus and UPower — no polling delay.
+  </Card>
+  <Card title="Lightweight" icon="feather">
+    39 KB binary with minimal CPU and memory usage.
+  </Card>
+</CardGroup>
 
-## Create beautiful pages
+## Requirements
 
-Everything you need to create world-class documentation.
+| Requirement | Notes |
+|-------------|-------|
+| Linux | D-Bus support required |
+| Qt6 | Core, Widgets, DBus modules |
+| UPower | Battery status provider |
+| Notification daemon | Optional: libnotify, dunst, mako, swaync |
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
-
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
+<Card title="Get started" icon="download" href="/installation" horizontal>
+  Install via AUR or build from source.
 </Card>

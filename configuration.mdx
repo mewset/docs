@@ -1,0 +1,46 @@
+---
+title: "Configuration"
+description: "Configure notification preferences and thresholds"
+---
+
+Settings are stored in `~/.config/headsetstatus/config.ini`.
+
+## Editing settings
+
+Open the settings dialog from the tray menu: right-click the tray icon → **Settings**.
+
+You can also edit the file directly:
+
+```ini
+[notifications]
+enabled=true
+lowBatteryThreshold=20
+notifyOnLowBattery=true
+notifyOnChargingComplete=true
+notifyOnDisconnect=true
+
+[general]
+updateInterval=30000
+```
+
+## Options
+
+### Notifications
+
+| Key | Default | Description |
+|-----|---------|-------------|
+| `enabled` | `true` | Enable or disable all notifications |
+| `lowBatteryThreshold` | `20` | Battery percentage that triggers a low battery alert |
+| `notifyOnLowBattery` | `true` | Send a notification when battery is low |
+| `notifyOnChargingComplete` | `true` | Send a notification when charging is done |
+| `notifyOnDisconnect` | `true` | Send a notification when a device disconnects |
+
+### General
+
+| Key | Default | Description |
+|-----|---------|-------------|
+| `updateInterval` | `30000` | Fallback polling interval in milliseconds (30 seconds) |
+
+<Note>
+  `updateInterval` is a fallback for missed D-Bus events. Under normal conditions, HeadsetStatus updates in real time via UPower.
+</Note>
